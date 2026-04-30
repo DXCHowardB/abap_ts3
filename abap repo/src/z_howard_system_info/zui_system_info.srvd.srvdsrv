@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Def system info'
+define service ZUI_SYSTEM_INFO {
+  expose ZCE_SYSTEM_INFO as SystemInfo;
+}
